@@ -54,4 +54,4 @@ model.fit(X_train, y_train, epochs=2, validation_data=(X_test, y_test))
 # -----------------------------
 # Save entire pipeline
 # -----------------------------
-#model.save("sentiment_model")  # includes vectorizer + LSTM
+model.save("gs://sentiment-analysis-bucket/model-output-dir/sentiment-model")  # includes vectorizer + LSTM
